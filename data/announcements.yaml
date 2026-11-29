@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-11-28 08:35"
+searched_at: "2026-11-29 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -89,6 +89,7 @@ announcements:
   - {company: 国家开发银行, title: "国家开发银行2027年校园招聘公告", url: "https://www.yinhangzhaopin.com/gjkfyh/2026-09-12/225634.htm", date: "2026-09-12"}
   - {company: 中信集团, title: "中信集团总部2027年校园招聘全面启动（截至10月8日）", url: "https://www.ncss.cn/student/jobs/93AyEL4meoBjQ3ZraqnReo/detail.html", date: ""}
   - {company: 中信集团, title: "中信银行2027年校园招聘公告", url: "https://career.nankai.edu.cn/correcruit/content/id/117681.html", date: ""}
+  - {company: 中信集团, title: "中信机电制造集团有限公司2027年校园招聘", url: "https://www.wondercv.com/xiaozhao/citic-mechanical-houma-2027-campus-22261-d5d5ae/", date: "2026-11-28"}
   - {company: 光大集团, title: "2027年中国光大银行秋季校园招聘启事", url: "https://www.yinhangzhaopin.com/guangdayh/2026-10-01/227007.htm", date: "2026-10-01"}
   - {company: 民生银行, title: "民生科技（民生银行科技子公司）2027届校园招聘及实习生招聘", url: "https://campus.niuqizp.com/schedule-7rwlNCC5t.html", date: "2026-10-13"}
   - {company: 民生银行, title: "中国民生银行青岛分行2027届校园招聘&实习生招聘", url: "https://campus.niuqizp.com/schedule-7mrUNnNtn.html", date: "2026-10-16"}
@@ -302,6 +303,7 @@ announcements:
   - {company: 中国平安, title: "【实习】平安证券2027届日常实习招聘（至2027年1月22日）", url: "https://campus.niuqizp.com/schedule-78kUtLnnz.html", date: "2026-11-23"}
   - {company: 上海期货交易所, title: "上海期货交易所 上海国际能源交易中心2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/shfe-ine-shanghai-2027-campus-21725-424887/", date: "2026-11-21"}
   - {company: 中国银联, title: "中国银联2027年度校园招聘（至12月22日）", url: "https://campus.niuqizp.com/schedule-7ykUtLMtM.html", date: "2026-11-24"}
+  - {company: 中国银联, title: "银联国际2027年度校园招聘", url: "https://campus.niuqizp.com/schedule-7lk8t55Nt.html", date: "2026-11-27"}
   - {company: 大连商品交易所, title: "大商所秋季校园招聘公告（应为2027届，至12月22日）", url: "https://campus.niuqizp.com/schedule-7kUUtLMNz.html", date: "2026-11-24"}
   - {company: 中国金融电子化集团, title: "中国金融电子化集团及所属单位2027年度校园招聘公告（至12月14日）", url: "https://campus.niuqizp.com/schedule-7r88tLMnL.html", date: "2026-11-25"}
   - {company: 中国五矿, title: "五矿矿业控股2027校园招聘", url: "https://campus.niuqizp.com/schedule-78krt5L5z.html", date: "2026-11-25"}
