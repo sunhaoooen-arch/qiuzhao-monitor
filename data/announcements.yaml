@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-02 08:35"
+searched_at: "2026-12-03 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -317,6 +317,8 @@ announcements:
   - {company: 中国长城资产, title: "中国长城资产管理股份有限公司2027年度校园招聘", url: "https://campus.niuqizp.com/schedule-7yYyt5t5t.html", date: "2026-12-02"}
   - {company: 中国诚通, title: "中国诚通控股集团有限公司2027届校园招聘（报名截止12月18日）", url: "https://campus.niuqizp.com/schedule-7wYrt5Nn5.html", date: "2026-12-01"}
   - {company: 融通基金, title: "融通基金管理有限公司2027届校园招聘（截止12月18日）", url: "https://campus.niuqizp.com/schedule-7mmyt5tLa.html", date: "2026-12-01"}
+  - {company: 中国水务投资, title: "中国水务投资集团有限公司2027届校园招聘", url: "https://campus.niuqizp.com/schedule-7ymYt5tnL.html", date: "2026-12-02"}
+  - {company: 济南城建集团, title: "济南城市建设集团有限公司2027届高校毕业生招聘公告（报名至12月4日17:00）", url: "https://www.wondercv.com/xiaozhao/jinan-urban-construction-group-2027-campus-22516-4e6ca1/", date: "2026-12-02"}
 not_found:
   - 鲁商集团
   - 山东中烟
