@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-03 08:35"
+searched_at: "2026-12-04 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -234,6 +234,7 @@ announcements:
   - {company: 广西数据集团, title: "广西数据集团2027届校园招聘", url: "https://campus.niuqizp.com/schedule-7w8rNMZaa.html", date: "2026-11-01"}
   - {company: 中国能建, title: "中国能建西北电力建设工程有限公司2027届秋季校园招聘", url: "https://www.wondercv.com/xiaozhao/ceec-northwest-power-xian-autumn-20254-c80e44/", date: "2026-11-01"}
   - {company: 中国能建, title: "中国能建西南电力设计院2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-7ksyNMZnZ.html", date: "2026-11-01"}
+  - {company: 中国能建, title: "中国能建城市发展公司2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/ceec-urban-investment-2027-campus-22552-a4d718/", date: "2026-12-03"}
   - {company: 西安银行, title: "西安银行2027校园招聘", url: "https://campus.niuqizp.com/schedule-7UUmNMZM5.html", date: "2026-11-02"}
   - {company: 宁德时代, title: "宁德时代2027届全球校园招聘", url: "https://campus.niuqizp.com/schedule-7ykmNMZnz.html", date: "2026-11-01"}
   - {company: 珠海农商银行, title: "珠海农商银行2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-78kmNMZn5.html", date: "2026-11-01"}
@@ -319,6 +320,7 @@ announcements:
   - {company: 融通基金, title: "融通基金管理有限公司2027届校园招聘（截止12月18日）", url: "https://campus.niuqizp.com/schedule-7mmyt5tLa.html", date: "2026-12-01"}
   - {company: 中国水务投资, title: "中国水务投资集团有限公司2027届校园招聘", url: "https://campus.niuqizp.com/schedule-7ymYt5tnL.html", date: "2026-12-02"}
   - {company: 济南城建集团, title: "济南城市建设集团有限公司2027届高校毕业生招聘公告（报名至12月4日17:00）", url: "https://www.wondercv.com/xiaozhao/jinan-urban-construction-group-2027-campus-22516-4e6ca1/", date: "2026-12-02"}
+  - {company: 中国证券投资基金业协会, title: "中国证券投资基金业协会2027年度校园招聘公告", url: "https://www.wondercv.com/xiaozhao/china-amac-2027-campus-beijing-22553-f4a97d/", date: "2026-12-03"}
 not_found:
   - 鲁商集团
   - 山东中烟
