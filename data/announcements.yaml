@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-04 08:35"
+searched_at: "2026-12-05 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -291,6 +291,7 @@ announcements:
   - {company: 中核集团, title: "中核浙能2027校园招聘（宁波象山金七门核电）", url: "https://www.wondercv.com/xiaozhao/cnnc-zhejiang-ningbo-xiangshan-2027-campus-21814-f998b3/", date: "2026-11-23"}
   - {company: 中核集团, title: "中核五公司2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/cnnc-fifth-construction-2027-campus-21983-71f28a/", date: "2026-11-25"}
   - {company: 中核集团, title: "甘肃中核弘源企业管理有限公司2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-7Ywyt55nZ.html", date: "2026-11-28"}
+  - {company: 中核集团, title: "中核运维2027年校园招聘公告", url: "https://m.gwy.com/gqzp/416544.html", date: "2026-12-03"}
   - {company: 中国供销集团, title: "中国供销集团2027年度应届高校毕业生招聘公告", url: "https://campus.niuqizp.com/schedule-78UktLtaN.html", date: "2026-11-15"}
   - {company: 中国雄安集团, title: "中国雄安集团2027年度校园招聘公告", url: "https://campus.niuqizp.com/schedule-7UwmtLtZz.html", date: "2026-11-14"}
   - {company: 东营国投, title: "东营市国有资本投资集团2027届秋季校园招聘", url: "https://www.wondercv.com/xiaozhao/dongying-state-capital-investment-27-autumn-21205-c7fb7a/", date: "2026-11-14"}
@@ -321,6 +322,8 @@ announcements:
   - {company: 中国水务投资, title: "中国水务投资集团有限公司2027届校园招聘", url: "https://campus.niuqizp.com/schedule-7ymYt5tnL.html", date: "2026-12-02"}
   - {company: 济南城建集团, title: "济南城市建设集团有限公司2027届高校毕业生招聘公告（报名至12月4日17:00）", url: "https://www.wondercv.com/xiaozhao/jinan-urban-construction-group-2027-campus-22516-4e6ca1/", date: "2026-12-02"}
   - {company: 中国证券投资基金业协会, title: "中国证券投资基金业协会2027年度校园招聘公告", url: "https://www.wondercv.com/xiaozhao/china-amac-2027-campus-beijing-22553-f4a97d/", date: "2026-12-03"}
+  - {company: 中国交建, title: "中交建筑集团2027届校园招聘公告", url: "https://m.gwy.com/gqzp/416575.html", date: "2026-12-03"}
+  - {company: 国药集团, title: "国药集团2027届校园招聘（星耀计划）", url: "https://m.gwy.com/gqzp/416407.html", date: "2026-12-01"}
 not_found:
   - 鲁商集团
   - 山东中烟
