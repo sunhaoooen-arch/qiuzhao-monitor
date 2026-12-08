@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-07 08:35"
+searched_at: "2026-12-08 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -168,6 +168,7 @@ announcements:
   - {company: 浙江省能源集团, title: "浙能燃料有限公司2027年校园招聘", url: "https://campus.niuqizp.com/schedule-7yUrNnM5N.html", date: "2026-10-25"}
   - {company: 湖南银行, title: "湖南银行2027届全球校园招聘", url: "https://campus.niuqizp.com/schedule-7kylNnC5L.html", date: "2026-10-23"}
   - {company: 国机集团, title: "国机集团总部及下属企业青蓝计划2027届管培生招聘", url: "https://campus.niuqizp.com/schedule-7ymlNnC5N.html", date: "2026-10-23"}
+  - {company: 国机集团, title: "洛阳轴承研究所有限公司2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/luoyang-bearing-institute-2027-campus-22715-2b3804/", date: "2026-12-07"}
   - {company: 广东省铁投集团, title: "广东省铁投集团2027年校园招聘（城际轨道交通运营）", url: "https://campus.niuqizp.com/schedule-7ly8NnCNN.html", date: "2026-10-23"}
   - {company: 超聚变, title: "超聚变2027届校园招聘（智企生态事业部）", url: "https://campus.niuqizp.com/schedule-7km8NnCNZ.html", date: "2026-10-23"}
   - {company: 中国一汽, title: "一汽出行科技有限公司2027校园招聘", url: "https://campus.niuqizp.com/schedule-7r8sNnCtM.html", date: "2026-10-23"}
