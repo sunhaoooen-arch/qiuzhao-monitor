@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-08 08:35"
+searched_at: "2026-12-09 20:55"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -125,6 +125,7 @@ announcements:
   - {company: 网易, title: "【实习】网易27年实习职位汇总（10月第5期，产品运营实习生等）", url: "https://campus.niuqizp.com/schedule-7YYmNMLCa.html", date: "2026-10-28"}
   - {company: 网易, title: "【实习】网易元气女性向IP营销线上实习招募", url: "https://campus.niuqizp.com/schedule-7wmyNMtZC.html", date: "2026-10-31"}
   - {company: 网易, title: "【实习】网易文创浪潮工作室日常实习生招聘（北京）", url: "https://www.wondercv.com/xiaozhao/netease-wave-studio-beijing-intern-2026-20260-c8e892/", date: "2026-11-01"}
+  - {company: 网易, title: "【实习】网易最新实习职位信息汇总（12月第2期）", url: "https://campus.niuqizp.com/schedule-7w8lt5aaC.html", date: "2026-12-09"}
   - {company: 快手, title: "快手启动2027届秋季校园招聘", url: "https://finance.sina.com.cn/tech/roll/2026-08-12/doc-ininaezk5250932.shtml", date: "2026-08-12"}
   - {company: 拼多多, title: "拼多多2027届校招正式批启动（7大职类3000+人）", url: "https://news.qq.com/rain/a/20260902A089SY00", date: "2026-09-02"}
   - {company: 拼多多, title: "拼多多集团商务管培生岗位新增（2027校招）", url: "https://campus.niuqizp.com/schedule-7YsYNnanM.html", date: "2026-10-22"}
@@ -325,6 +326,7 @@ announcements:
   - {company: 中国证券投资基金业协会, title: "中国证券投资基金业协会2027年度校园招聘公告", url: "https://www.wondercv.com/xiaozhao/china-amac-2027-campus-beijing-22553-f4a97d/", date: "2026-12-03"}
   - {company: 中国交建, title: "中交建筑集团2027届校园招聘公告", url: "https://m.gwy.com/gqzp/416575.html", date: "2026-12-03"}
   - {company: 国药集团, title: "国药集团2027届校园招聘（星耀计划）", url: "https://m.gwy.com/gqzp/416407.html", date: "2026-12-01"}
+  - {company: 成方金融科技, title: "成方金融科技有限公司2027年度校园招聘公告（网申截止12月30日）", url: "https://campus.niuqizp.com/schedule-7r88t5anC.html", date: "2026-12-09"}
 not_found:
   - 鲁商集团
   - 山东中烟
