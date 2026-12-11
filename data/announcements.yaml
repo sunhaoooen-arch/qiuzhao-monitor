@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-10 08:35"
+searched_at: "2026-12-11 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -34,6 +34,7 @@ announcements:
   - {company: 中国电科, title: "中国电子科技财务有限公司2027届校园招聘公告（至12月23日）", url: "https://campus.niuqizp.com/schedule-7YkstLMnt.html", date: "2026-11-25"}
   - {company: 中国电科, title: "电子科学研究院2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/cetc-electronic-science-academy-2027-campus-22276-676c26/", date: "2026-11-29"}
   - {company: 中国电科, title: "中国电科36所2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/cetc36-2027-autumn-campus-22367-d94b6f/", date: "2026-11-30"}
+  - {company: 中国电科, title: "中国电科发展规划研究院2027届校园招聘", url: "https://campus.niuqizp.com/schedule-78Ukt5CCa.html", date: "2026-12-10"}
   - {company: 中国电子CEC, title: "中国电子信息产业集团有限公司2027届校园招聘信息", url: "https://www.gaoxiaojob.com/announcement/detail/428981.html", date: ""}
   - {company: 中国信科, title: "中国信科集团2027校园招聘启动", url: "https://www.gwy.com/gqzp/413628.html", date: ""}
   - {company: 中国信科, title: "数据所（兴唐公司）2027届校园招聘", url: "https://campus.niuqizp.com/schedule-78Ymt55nM.html", date: "2026-11-28"}
@@ -327,6 +328,10 @@ announcements:
   - {company: 中国交建, title: "中交建筑集团2027届校园招聘公告", url: "https://m.gwy.com/gqzp/416575.html", date: "2026-12-03"}
   - {company: 国药集团, title: "国药集团2027届校园招聘（星耀计划）", url: "https://m.gwy.com/gqzp/416407.html", date: "2026-12-01"}
   - {company: 成方金融科技, title: "成方金融科技有限公司2027年度校园招聘公告（网申截止12月30日）", url: "https://campus.niuqizp.com/schedule-7r88t5anC.html", date: "2026-12-09"}
+  - {company: 中国建科, title: "中国建科2027届校园招聘", url: "https://campus.niuqizp.com/schedule-7rwmt5Czz.html", date: "2026-12-10"}
+  - {company: 网联清算, title: "网联清算有限公司2027年度校园招聘（网申截止1月4日）", url: "https://campus.niuqizp.com/schedule-7mkkt5Cna.html", date: "2026-12-10"}
+  - {company: 中国航材, title: "中国航材集团2027届校园招聘公告", url: "https://campus.niuqizp.com/schedule-7wkkt5CCZ.html", date: "2026-12-10"}
+  - {company: 中国铝业集团, title: "西南铝业2027届秋季校园招聘", url: "https://www.wondercv.com/xiaozhao/chinalco-southwest-aluminum-chongqing-2027-campus-23034-eb4178/", date: "2026-12-11"}
 not_found:
   - 鲁商集团
   - 山东中烟
