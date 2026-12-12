@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-11 08:35"
+searched_at: "2026-12-12 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -55,6 +55,7 @@ announcements:
   - {company: 航空工业, title: "航空工业导弹院2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/avic-missile-institute-2027-campus-20666-111a22/", date: "2026-11-08"}
   - {company: 航空工业, title: "中航工业集团财务有限责任公司2027届校园招聘（北京）", url: "https://www.wondercv.com/xiaozhao/avic-finance-beijing-2027-campus-21722-49a613/", date: "2026-11-21"}
   - {company: 航空工业, title: "航空工业航宇、导弹院、沈阳所2027届校园招聘（至12月20日）", url: "https://campus.niuqizp.com/schedule-7UsUtLCMn.html", date: "2026-11-22"}
+  - {company: 航空工业, title: "航空工业规划总院2027届秋季校园招聘（硕博，截止2027年2月9日）", url: "https://campus.niuqizp.com/schedule-7UUlt5n5N.html", date: "2026-12-11"}
   - {company: 中国通号, title: "中国通号2027届校园招聘全面启动", url: "https://www.dikongjie.com/11126.html", date: ""}
   # --- 央企·能源与综合 ---
   - {company: 国家能源集团, title: "国家能源集团2027年度高校毕业生直招（10月25日全国统考）", url: "https://zhaopin.chnenergy.com.cn/annc/annclist?ggtype=1", date: "2026-09-04"}
@@ -238,6 +239,7 @@ announcements:
   - {company: 中国能建, title: "中国能建西北电力建设工程有限公司2027届秋季校园招聘", url: "https://www.wondercv.com/xiaozhao/ceec-northwest-power-xian-autumn-20254-c80e44/", date: "2026-11-01"}
   - {company: 中国能建, title: "中国能建西南电力设计院2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-7ksyNMZnZ.html", date: "2026-11-01"}
   - {company: 中国能建, title: "中国能建城市发展公司2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/ceec-urban-investment-2027-campus-22552-a4d718/", date: "2026-12-03"}
+  - {company: 中国能建, title: "中国能建新疆电力设计院2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/ceec-xinjiang-power-design-2027-campus-23063-98808a/", date: "2026-12-11"}
   - {company: 西安银行, title: "西安银行2027校园招聘", url: "https://campus.niuqizp.com/schedule-7UUmNMZM5.html", date: "2026-11-02"}
   - {company: 宁德时代, title: "宁德时代2027届全球校园招聘", url: "https://campus.niuqizp.com/schedule-7ykmNMZnz.html", date: "2026-11-01"}
   - {company: 珠海农商银行, title: "珠海农商银行2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-78kmNMZn5.html", date: "2026-11-01"}
@@ -332,10 +334,10 @@ announcements:
   - {company: 网联清算, title: "网联清算有限公司2027年度校园招聘（网申截止1月4日）", url: "https://campus.niuqizp.com/schedule-7mkkt5Cna.html", date: "2026-12-10"}
   - {company: 中国航材, title: "中国航材集团2027届校园招聘公告", url: "https://campus.niuqizp.com/schedule-7wkkt5CCZ.html", date: "2026-12-10"}
   - {company: 中国铝业集团, title: "西南铝业2027届秋季校园招聘", url: "https://www.wondercv.com/xiaozhao/chinalco-southwest-aluminum-chongqing-2027-campus-23034-eb4178/", date: "2026-12-11"}
+  - {company: 山东钢铁集团, title: "山钢集团2027年招聘公告（校招165人+少量社招，山东省国资委发布）", url: "https://c.m.163.com/news/a/LCF1K8TO0545UE5Q.html", date: "2026-11-23"}
 not_found:
   - 鲁商集团
   - 山东中烟
-  - 山东钢铁集团
   - 华鲁控股
   - 鲁信集团
   - 山东国惠
