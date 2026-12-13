@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-12 08:35"
+searched_at: "2026-12-13 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -56,6 +56,7 @@ announcements:
   - {company: 航空工业, title: "中航工业集团财务有限责任公司2027届校园招聘（北京）", url: "https://www.wondercv.com/xiaozhao/avic-finance-beijing-2027-campus-21722-49a613/", date: "2026-11-21"}
   - {company: 航空工业, title: "航空工业航宇、导弹院、沈阳所2027届校园招聘（至12月20日）", url: "https://campus.niuqizp.com/schedule-7UsUtLCMn.html", date: "2026-11-22"}
   - {company: 航空工业, title: "航空工业规划总院2027届秋季校园招聘（硕博，截止2027年2月9日）", url: "https://campus.niuqizp.com/schedule-7UUlt5n5N.html", date: "2026-12-11"}
+  - {company: 航空工业, title: "中国航空研究院（航空工业智航院）2027届校园招聘（截止2027年1月9日）", url: "https://campus.niuqizp.com/schedule-78lUt5MNN.html", date: "2026-12-12"}
   - {company: 中国通号, title: "中国通号2027届校园招聘全面启动", url: "https://www.dikongjie.com/11126.html", date: ""}
   # --- 央企·能源与综合 ---
   - {company: 国家能源集团, title: "国家能源集团2027年度高校毕业生直招（10月25日全国统考）", url: "https://zhaopin.chnenergy.com.cn/annc/annclist?ggtype=1", date: "2026-09-04"}
@@ -113,6 +114,7 @@ announcements:
   - {company: 腾讯, title: "【实习】腾讯云智服科（成都）游戏+AI岗位招聘", url: "https://campus.niuqizp.com/schedule-7mw8NnZzN.html", date: "2026-10-20"}
   - {company: 腾讯, title: "【实习】腾讯27年实习 内容培训生·鹅媒派实习生专项招聘", url: "https://campus.niuqizp.com/schedule-7wyYNMNzt.html", date: "2026-10-29"}
   - {company: 腾讯, title: "腾讯云智服科技2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/tencent-yunzhifu-2027-campus-shenzhen-chengdu-22218-8d02ec/", date: "2026-11-27"}
+  - {company: 腾讯, title: "腾讯智研科技2027届校园招聘（截止2027年1月8日）", url: "https://campus.niuqizp.com/schedule-7krrt5nZz.html", date: "2026-12-11"}
   - {company: 阿里巴巴, title: "阿里巴巴2027届应届生招聘全球启动（AI岗位占80%）", url: "https://www.guancha.cn/economy/2026_08_05_826292.shtml", date: "2026-08-05"}
   - {company: 阿里巴巴, title: "阿里云2027届校招（管培生）", url: "https://campus.niuqizp.com/schedule-7ymmNCLMn.html", date: "2026-10-09"}
   - {company: 百度, title: "百度2027届校招正式启动（AI岗位占比超90%）", url: "https://m.thepaper.cn/newsDetail_forward_33555875", date: ""}
@@ -255,6 +257,7 @@ announcements:
   - {company: 招商银行, title: "招商银行深圳分行2027冬季校园招聘", url: "https://campus.niuqizp.com/schedule-7Yl8tLLLM.html", date: "2026-11-10"}
   - {company: 招商银行, title: "招商银行烟台分行2027冬季校园招聘", url: "https://campus.niuqizp.com/schedule-7YyktLLCa.html", date: "2026-11-11"}
   - {company: 招商银行, title: "招商银行总行2027校园招聘冬季场（补录，投递至12月4日）", url: "https://campus.niuqizp.com/schedule-7yYltLZta.html", date: "2026-11-16"}
+  - {company: 招商银行, title: "【实习】招商银行2027届寒假实习（全国核心城市分行，截止2027年1月8日）", url: "https://campus.niuqizp.com/schedule-7kslt5naN.html", date: "2026-12-11"}
   - {company: 比亚迪, title: "比亚迪2027届全球校园招聘汽车工程研究院专场", url: "https://campus.niuqizp.com/schedule-7mrUNMzMn.html", date: "2026-11-03"}
   - {company: 比亚迪, title: "比亚迪2027届全球校园招聘光伏&智慧物流团队专场", url: "https://campus.niuqizp.com/schedule-7mUrNMzMM.html", date: "2026-11-03"}
   - {company: 比亚迪, title: "比亚迪2027届全球校园招聘信息中心团队专场", url: "https://campus.niuqizp.com/schedule-7mwrNMaLL.html", date: "2026-11-03"}
@@ -331,6 +334,7 @@ announcements:
   - {company: 国药集团, title: "国药集团2027届校园招聘（星耀计划）", url: "https://m.gwy.com/gqzp/416407.html", date: "2026-12-01"}
   - {company: 成方金融科技, title: "成方金融科技有限公司2027年度校园招聘公告（网申截止12月30日）", url: "https://campus.niuqizp.com/schedule-7r88t5anC.html", date: "2026-12-09"}
   - {company: 中国建科, title: "中国建科2027届校园招聘", url: "https://campus.niuqizp.com/schedule-7rwmt5Czz.html", date: "2026-12-10"}
+  - {company: 中国建科, title: "中城规划（中国城市发展规划设计咨询有限公司）2027届校园招聘（截止2027年1月8日）", url: "https://campus.niuqizp.com/schedule-7wylt5nZa.html", date: "2026-12-11"}
   - {company: 网联清算, title: "网联清算有限公司2027年度校园招聘（网申截止1月4日）", url: "https://campus.niuqizp.com/schedule-7mkkt5Cna.html", date: "2026-12-10"}
   - {company: 中国航材, title: "中国航材集团2027届校园招聘公告", url: "https://campus.niuqizp.com/schedule-7wkkt5CCZ.html", date: "2026-12-10"}
   - {company: 中国铝业集团, title: "西南铝业2027届秋季校园招聘", url: "https://www.wondercv.com/xiaozhao/chinalco-southwest-aluminum-chongqing-2027-campus-23034-eb4178/", date: "2026-12-11"}
