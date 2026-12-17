@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-16 08:35"
+searched_at: "2026-12-17 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -46,6 +46,7 @@ announcements:
   - {company: 航天科工, title: "航天三江万峰科技2027届校园招聘（至11月30日）", url: "https://campus.niuqizp.com/schedule-7kYYtLztn.html", date: "2026-11-18"}
   - {company: 航天科工, title: "贵州航天控制技术2027届校园招聘（硕博）", url: "https://www.wondercv.com/xiaozhao/guizhou-aerospace-control-0612-2027-campus-21690-1e1654/", date: "2026-11-20"}
   - {company: 航天科工, title: "航天博目公司2027届校园招聘（航天科工二院二十三所下属）", url: "https://campus.niuqizp.com/schedule-7yUyt5Ltt.html", date: "2026-11-26"}
+  - {company: 航天科工, title: "航天科工三院三十五所2027校园招聘（硕士及以上）", url: "https://www.gwy.com/gqzp/417206.html", date: "2026-12-15"}
   - {company: 航天科技, title: "中国航天科技集团2027届校园招聘（国聘官方页）", url: "https://spacechina.iguopin.com/job-campus", date: ""}
   - {company: 航天科技, title: "航天金美、北京航天测控、世纪卫星等系统公司2027年校园招聘", url: "https://campus.niuqizp.com/schedule-7rkyNnMNa.html", date: "2026-10-26"}
   - {company: 航天科技, title: "六院西安航天发动机有限公司2027届校园招聘公告", url: "https://campus.niuqizp.com/schedule-7mYUt5N5t.html", date: "2026-11-29"}
@@ -131,6 +132,7 @@ announcements:
   - {company: 网易, title: "【实习】网易元气女性向IP营销线上实习招募", url: "https://campus.niuqizp.com/schedule-7wmyNMtZC.html", date: "2026-10-31"}
   - {company: 网易, title: "【实习】网易文创浪潮工作室日常实习生招聘（北京）", url: "https://www.wondercv.com/xiaozhao/netease-wave-studio-beijing-intern-2026-20260-c8e892/", date: "2026-11-01"}
   - {company: 网易, title: "【实习】网易最新实习职位信息汇总（12月第2期）", url: "https://campus.niuqizp.com/schedule-7w8lt5aaC.html", date: "2026-12-09"}
+  - {company: 网易, title: "【实习】网易云音乐 爱乐之城 AI设计精英实习生招聘（2027-2028届）", url: "https://campus.niuqizp.com/schedule-7kmytN5CM.html", date: "2026-12-15"}
   - {company: 快手, title: "快手启动2027届秋季校园招聘", url: "https://finance.sina.com.cn/tech/roll/2026-08-12/doc-ininaezk5250932.shtml", date: "2026-08-12"}
   - {company: 拼多多, title: "拼多多2027届校招正式批启动（7大职类3000+人）", url: "https://news.qq.com/rain/a/20260902A089SY00", date: "2026-09-02"}
   - {company: 拼多多, title: "拼多多集团商务管培生岗位新增（2027校招）", url: "https://campus.niuqizp.com/schedule-7YsYNnanM.html", date: "2026-10-22"}
@@ -302,6 +304,7 @@ announcements:
   - {company: 中核集团, title: "中核五公司2027届校园招聘", url: "https://www.wondercv.com/xiaozhao/cnnc-fifth-construction-2027-campus-21983-71f28a/", date: "2026-11-25"}
   - {company: 中核集团, title: "甘肃中核弘源企业管理有限公司2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-7Ywyt55nZ.html", date: "2026-11-28"}
   - {company: 中核集团, title: "中核运维2027年校园招聘公告", url: "https://m.gwy.com/gqzp/416544.html", date: "2026-12-03"}
+  - {company: 中核集团, title: "中核霞浦核电2027年校园招聘（截止2027年1月12日）", url: "https://campus.niuqizp.com/schedule-7sk8tN5tn.html", date: "2026-12-15"}
   - {company: 中国供销集团, title: "中国供销集团2027年度应届高校毕业生招聘公告", url: "https://campus.niuqizp.com/schedule-78UktLtaN.html", date: "2026-11-15"}
   - {company: 中国雄安集团, title: "中国雄安集团2027年度校园招聘公告", url: "https://campus.niuqizp.com/schedule-7UwmtLtZz.html", date: "2026-11-14"}
   - {company: 东营国投, title: "东营市国有资本投资集团2027届秋季校园招聘", url: "https://www.wondercv.com/xiaozhao/dongying-state-capital-investment-27-autumn-21205-c7fb7a/", date: "2026-11-14"}
@@ -344,6 +347,8 @@ announcements:
   - {company: 山东钢铁集团, title: "山钢集团2027年招聘公告（校招165人+少量社招，山东省国资委发布）", url: "https://c.m.163.com/news/a/LCF1K8TO0545UE5Q.html", date: "2026-11-23"}
   - {company: 上海黄金交易所, title: "上海黄金交易所及下属子公司2027年校园招聘公告（共13人，报名至2027年1月4日）", url: "https://www.gwy.com/gqzp/417099.html", date: "2026-12-14"}
   - {company: 中证中小投资者服务中心, title: "中证中小投资者服务中心2027年招聘公告（面向2027届，截止2027年1月15日）", url: "https://www.csrc.gov.cn/csrc/c100082/c7675599/content.shtml", date: "2026-12-07"}
+  - {company: 中国安能, title: "安能一局贵州公司2027年招聘公告（2027届应届生，截止2027年4月30日）", url: "https://www.gwy.com/gqzp/417198.html", date: "2026-12-15"}
+  - {company: 中国证券投资者保护基金, title: "中国证券投资者保护基金公司2027招聘公告（硕士及以上，报名至2027年1月6日）", url: "https://www.gwy.com/gqzp/417271.html", date: "2026-12-16"}
 not_found:
   - 鲁商集团
   - 山东中烟
