@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-17 08:35"
+searched_at: "2026-12-18 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -285,6 +285,7 @@ announcements:
   - {company: 中国煤炭地质总局, title: "中国煤炭地质总局2027年校园招聘", url: "https://campus.niuqizp.com/schedule-7wYUNMCnC.html", date: "2026-11-06"}
   - {company: 中信证券, title: "中信证券（山东）有限责任公司2027年校园招聘", url: "https://campus.niuqizp.com/schedule-7YlsNMnZM.html", date: "2026-11-07"}
   - {company: 中国铁建, title: "中铁十四局铁正检测科技2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-7rlYNMntt.html", date: "2026-11-07"}
+  - {company: 中国铁建, title: "中国铁建昆仑投资集团2027届高校毕业生招聘公告", url: "https://www.gwy.com/gqzp/417339.html", date: "2026-12-17"}
   - {company: 中国建研院, title: "北京建筑机械化研究院2027年度校园招聘", url: "https://campus.niuqizp.com/schedule-7UwlNMntn.html", date: "2026-11-06"}
   - {company: 山东海洋集团, title: "山东海洋集团有限公司2027届校园招聘公告", url: "https://www.wondercv.com/xiaozhao/sdmg-2027-campus-jinan-qingdao-shanghai-20664-6e5615/", date: "2026-11-08"}
   - {company: 中国中铁, title: "中铁九桥2027届校园招聘", url: "https://campus.niuqizp.com/schedule-7wlrNMnMt.html", date: "2026-11-08"}
@@ -305,6 +306,7 @@ announcements:
   - {company: 中核集团, title: "甘肃中核弘源企业管理有限公司2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-7Ywyt55nZ.html", date: "2026-11-28"}
   - {company: 中核集团, title: "中核运维2027年校园招聘公告", url: "https://m.gwy.com/gqzp/416544.html", date: "2026-12-03"}
   - {company: 中核集团, title: "中核霞浦核电2027年校园招聘（截止2027年1月12日）", url: "https://campus.niuqizp.com/schedule-7sk8tN5tn.html", date: "2026-12-15"}
+  - {company: 中核集团, title: "中核海洋2027年校园招聘", url: "https://www.wondercv.com/xiaozhao/cnnc-ocean-2027-campus-recruitment-shanghai-23451-e173ae/", date: "2026-12-17"}
   - {company: 中国供销集团, title: "中国供销集团2027年度应届高校毕业生招聘公告", url: "https://campus.niuqizp.com/schedule-78UktLtaN.html", date: "2026-11-15"}
   - {company: 中国雄安集团, title: "中国雄安集团2027年度校园招聘公告", url: "https://campus.niuqizp.com/schedule-7UwmtLtZz.html", date: "2026-11-14"}
   - {company: 东营国投, title: "东营市国有资本投资集团2027届秋季校园招聘", url: "https://www.wondercv.com/xiaozhao/dongying-state-capital-investment-27-autumn-21205-c7fb7a/", date: "2026-11-14"}
@@ -348,7 +350,10 @@ announcements:
   - {company: 上海黄金交易所, title: "上海黄金交易所及下属子公司2027年校园招聘公告（共13人，报名至2027年1月4日）", url: "https://www.gwy.com/gqzp/417099.html", date: "2026-12-14"}
   - {company: 中证中小投资者服务中心, title: "中证中小投资者服务中心2027年招聘公告（面向2027届，截止2027年1月15日）", url: "https://www.csrc.gov.cn/csrc/c100082/c7675599/content.shtml", date: "2026-12-07"}
   - {company: 中国安能, title: "安能一局贵州公司2027年招聘公告（2027届应届生，截止2027年4月30日）", url: "https://www.gwy.com/gqzp/417198.html", date: "2026-12-15"}
+  - {company: 中国安能, title: "中国安能三局2027年校园招聘", url: "https://campus.niuqizp.com/schedule-7ysYtNNNL.html", date: "2026-12-16"}
   - {company: 中国证券投资者保护基金, title: "中国证券投资者保护基金公司2027招聘公告（硕士及以上，报名至2027年1月6日）", url: "https://www.gwy.com/gqzp/417271.html", date: "2026-12-16"}
+  - {company: 中国证券业协会, title: "中国证券业协会2027年校园招聘公告", url: "https://www.wondercv.com/xiaozhao/china-securities-association-beijing-2027-campus-23454-dd29e2/", date: "2026-12-17"}
+  - {company: 中欧基金, title: "【实习】中欧基金日常实习（权益研究，上海，截止2027年2月14日）", url: "https://campus.niuqizp.com/schedule-7UyltNNNz.html", date: "2026-12-16"}
 not_found:
   - 鲁商集团
   - 山东中烟
