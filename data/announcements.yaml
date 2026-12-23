@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-22 08:35"
+searched_at: "2026-12-23 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -216,6 +216,7 @@ announcements:
   - {company: 中国建筑, title: "中建科工2027届校园招聘公告", url: "https://www.gwy.com/gqzp/417404.html", date: "2026-12-18"}
   - {company: 中国建筑, title: "中建八局发展建设公司2027届冬季校园招聘（至2027年1月16日）", url: "https://campus.niuqizp.com/schedule-7kkstNZLz.html", date: "2026-12-19"}
   - {company: 中国建筑, title: "中建三局西南公司2027届校园招聘公告", url: "https://www.gwy.com/gqzp/417436.html", date: "2026-12-21"}
+  - {company: 中国建筑, title: "中建八局第一建设有限公司2027届校园招聘（至2027年1月19日）", url: "https://campus.niuqizp.com/schedule-7kwUtNZna.html", date: "2026-12-22"}
   - {company: 顺丰集团, title: "顺丰集团2027届FMP财务管培生项目", url: "https://campus.niuqizp.com/schedule-7rwmNnMNC.html", date: "2026-10-26"}
   - {company: 英伟达, title: "【实习】NVIDIA 2027春季实习生招聘", url: "https://campus.niuqizp.com/schedule-7kwYNnMM5.html", date: "2026-10-26"}
   - {company: 格力电器, title: "格力电器2027届校园招聘（石家庄）", url: "https://campus.niuqizp.com/schedule-7kksNnnCL.html", date: "2026-10-26"}
@@ -367,6 +368,7 @@ announcements:
   - {company: 东方财富, title: "东方财富2027届秋招补录（含济南）", url: "https://campus.niuqizp.com/schedule-7w8ltNtCZ.html", date: "2026-12-18"}
   - {company: 中国印钞造币, title: "中国印钞造币集团2027年校园招聘公告（共招13人，报名至2027年1月11日）", url: "https://www.gwy.com/gqzp/417440.html", date: "2026-12-21"}
   - {company: 中国船舶, title: "中船七一一所2027届校园招聘（上海）", url: "https://www.gwy.com/gqzp/417469.html", date: "2026-12-21"}
+  - {company: 澳柯玛, title: "澳柯玛股份有限公司2027届校园招聘（至2027年1月19日）", url: "https://campus.niuqizp.com/schedule-7rUltNz5z.html", date: "2026-12-22"}
 not_found:
   - 鲁商集团
   - 山东中烟
