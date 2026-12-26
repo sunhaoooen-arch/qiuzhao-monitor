@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-25 08:35"
+searched_at: "2026-12-26 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -40,6 +40,7 @@ announcements:
   - {company: 中国电科, title: "中国电科五十五所2027届校园招聘公告（硕博，南京）", url: "https://www.gwy.com/gqzp/417427.html", date: "2026-12-21"}
   - {company: 中国电科, title: "中国电科12所2027届校园招聘公告（硕士及以上）", url: "https://www.gwy.com/gqzp/417569.html", date: "2026-12-23"}
   - {company: 中国电科, title: "电科博微（中国电科38所）2027届校园招聘", url: "https://www.gwy.com/gqzp/417534.html", date: "2026-12-22"}
+  - {company: 中国电科, title: "中国电科产业基础研究院2027届校园招聘公告（硕士及以上）", url: "https://www.gwy.com/gqzp/417611.html", date: "2026-12-24"}
   - {company: 中国电子CEC, title: "中国电子信息产业集团有限公司2027届校园招聘信息", url: "https://www.gaoxiaojob.com/announcement/detail/428981.html", date: ""}
   - {company: 中国信科, title: "中国信科集团2027校园招聘启动", url: "https://www.gwy.com/gqzp/413628.html", date: ""}
   - {company: 中国信科, title: "数据所（兴唐公司）2027届校园招聘", url: "https://campus.niuqizp.com/schedule-78Ymt55nM.html", date: "2026-11-28"}
@@ -56,6 +57,7 @@ announcements:
   - {company: 航天科技, title: "中国航天科技集团2027届校园招聘（国聘官方页）", url: "https://spacechina.iguopin.com/job-campus", date: ""}
   - {company: 航天科技, title: "航天金美、北京航天测控、世纪卫星等系统公司2027年校园招聘", url: "https://campus.niuqizp.com/schedule-7rkyNnMNa.html", date: "2026-10-26"}
   - {company: 航天科技, title: "六院西安航天发动机有限公司2027届校园招聘公告", url: "https://campus.niuqizp.com/schedule-7mYUt5N5t.html", date: "2026-11-29"}
+  - {company: 航天科技, title: "北京空间机电研究所2027年校园招聘公告（2027届硕士及以上）", url: "https://www.gwy.com/gqzp/417615.html", date: "2026-12-24"}
   - {company: 航空工业, title: "中国航空工业集团2027届校园招聘正式启动", url: "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c35842048/content.html", date: ""}
   - {company: 航空工业, title: "航空工业第一飞机设计研究院2027届校园招聘公告", url: "https://www.sdrcjy.com.cn/index.php?a=shows&catid=65&id=61589", date: "2026-10-09"}
   - {company: 航空工业, title: "航空工业济南特种结构研究所2027届校园招聘公告", url: "https://www.sdrcjy.com.cn/index.php?a=shows&catid=66&id=61632", date: "2026-10-13"}
@@ -66,6 +68,7 @@ announcements:
   - {company: 航空工业, title: "航空工业规划总院2027届秋季校园招聘（硕博，截止2027年2月9日）", url: "https://campus.niuqizp.com/schedule-7UUlt5n5N.html", date: "2026-12-11"}
   - {company: 航空工业, title: "中国航空研究院（航空工业智航院）2027届校园招聘（截止2027年1月9日）", url: "https://campus.niuqizp.com/schedule-78lUt5MNN.html", date: "2026-12-12"}
   - {company: 航空工业, title: "航空工业综合所2027届校园招聘正式启动（至2027年1月21日）", url: "https://campus.niuqizp.com/schedule-7mlUtNa5t.html", date: "2026-12-24"}
+  - {company: 航空工业, title: "中国空空导弹研究院2027届校园招聘公告（硕博）", url: "https://www.gwy.com/gqzp/417734.html", date: "2026-12-25"}
   - {company: 中国通号, title: "中国通号2027届校园招聘全面启动", url: "https://www.dikongjie.com/11126.html", date: ""}
   # --- 央企·能源与综合 ---
   - {company: 国家能源集团, title: "国家能源集团2027年度高校毕业生直招（10月25日全国统考）", url: "https://zhaopin.chnenergy.com.cn/annc/annclist?ggtype=1", date: "2026-09-04"}
@@ -127,6 +130,7 @@ announcements:
   - {company: 腾讯, title: "腾讯智研科技2027届校园招聘（截止2027年1月8日）", url: "https://campus.niuqizp.com/schedule-7krrt5nZz.html", date: "2026-12-11"}
   - {company: 阿里巴巴, title: "阿里巴巴2027届应届生招聘全球启动（AI岗位占80%）", url: "https://www.guancha.cn/economy/2026_08_05_826292.shtml", date: "2026-08-05"}
   - {company: 阿里巴巴, title: "阿里云2027届校招（管培生）", url: "https://campus.niuqizp.com/schedule-7ymmNCLMn.html", date: "2026-10-09"}
+  - {company: 阿里巴巴, title: "淘宝闪购技术中心、平台业务中心27秋招（至2027年1月21日）", url: "https://campus.niuqizp.com/schedule-7sYUtNaNt.html", date: "2026-12-24"}
   - {company: 百度, title: "百度2027届校招正式启动（AI岗位占比超90%）", url: "https://m.thepaper.cn/newsDetail_forward_33555875", date: ""}
   - {company: 华为, title: "华为启动2027届应届生招聘（研发、销售、财经等）", url: "https://finance.sina.com.cn/wm/2026-08-15/doc-ininkrwq1862242.shtml", date: "2026-08-15"}
   - {company: 华为, title: "华为技术有限公司ICT BG 2027届应届生招聘（硬件类岗位）", url: "https://campus.niuqizp.com/schedule-7kryNntzL.html", date: "2026-10-19"}
@@ -377,6 +381,7 @@ announcements:
   - {company: 澳柯玛, title: "澳柯玛股份有限公司2027届校园招聘（至2027年1月19日）", url: "https://campus.niuqizp.com/schedule-7rUltNz5z.html", date: "2026-12-22"}
   - {company: 浦发银行, title: "【实习】浦发银行2027年度Call浦新星寒假实习生计划（总行及分支机构，至2027年1月6日）", url: "https://campus.niuqizp.com/schedule-7kYUtNa5M.html", date: "2026-12-24"}
   - {company: 烟台交运集团, title: "烟台交运集团2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-7yYUtNaLC.html", date: "2026-12-23"}
+  - {company: 中国对外贸易中心, title: "中国对外贸易中心集团有限公司2027年校园招聘公告（报名至2027年1月25日）", url: "https://www.wondercv.com/xiaozhao/canton-fair-group-2027-campus-recruitment-24028-ee01e5/", date: "2026-12-25"}
 not_found:
   - 鲁商集团
   - 山东中烟
