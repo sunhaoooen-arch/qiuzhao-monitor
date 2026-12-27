@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-26 08:35"
+searched_at: "2026-12-27 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -382,6 +382,7 @@ announcements:
   - {company: 浦发银行, title: "【实习】浦发银行2027年度Call浦新星寒假实习生计划（总行及分支机构，至2027年1月6日）", url: "https://campus.niuqizp.com/schedule-7kYUtNa5M.html", date: "2026-12-24"}
   - {company: 烟台交运集团, title: "烟台交运集团2027届秋季校园招聘", url: "https://campus.niuqizp.com/schedule-7yYUtNaLC.html", date: "2026-12-23"}
   - {company: 中国对外贸易中心, title: "中国对外贸易中心集团有限公司2027年校园招聘公告（报名至2027年1月25日）", url: "https://www.wondercv.com/xiaozhao/canton-fair-group-2027-campus-recruitment-24028-ee01e5/", date: "2026-12-25"}
+  - {company: 中国电气装备, title: "西安西电电工材料有限责任公司2027届秋季校园招聘（中国西电集团全资子公司）", url: "https://www.wondercv.com/xiaozhao/xidian-electric-materials-2027-campus-24069-5d8931/", date: "2026-12-26"}
 not_found:
   - 鲁商集团
   - 山东中烟
