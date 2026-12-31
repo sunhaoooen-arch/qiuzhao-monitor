@@ -1,5 +1,5 @@
 # 每日搜索整理的校招公告(Claude 定时任务写入,监控运行时并入邮件)。链接优先用官网/高校就业网,其次是转载。
-searched_at: "2026-12-30 08:35"
+searched_at: "2026-12-31 08:35"
 announcements:
   # --- 央企·信息通信军工 ---
   - {company: 国家电网, title: "国家电网2027年提前批校园招聘（正式第一批公告通常10月下旬发布）", url: "https://www.sohu.com/a/1079183361_121124029", date: ""}
@@ -70,6 +70,7 @@ announcements:
   - {company: 航空工业, title: "中国航空研究院（航空工业智航院）2027届校园招聘（截止2027年1月9日）", url: "https://campus.niuqizp.com/schedule-78lUt5MNN.html", date: "2026-12-12"}
   - {company: 航空工业, title: "航空工业综合所2027届校园招聘正式启动（至2027年1月21日）", url: "https://campus.niuqizp.com/schedule-7mlUtNa5t.html", date: "2026-12-24"}
   - {company: 航空工业, title: "中国空空导弹研究院2027届校园招聘公告（硕博）", url: "https://www.gwy.com/gqzp/417734.html", date: "2026-12-25"}
+  - {company: 航空工业, title: "高端航空装备技术创新中心（四川）2027届校招补录（成都）", url: "https://campus.niuqizp.com/schedule-7UmktNMLa.html", date: "2026-12-31"}
   - {company: 中国通号, title: "中国通号2027届校园招聘全面启动", url: "https://www.dikongjie.com/11126.html", date: ""}
   # --- 央企·能源与综合 ---
   - {company: 国家能源集团, title: "国家能源集团2027年度高校毕业生直招（10月25日全国统考）", url: "https://zhaopin.chnenergy.com.cn/annc/annclist?ggtype=1", date: "2026-09-04"}
@@ -296,6 +297,7 @@ announcements:
   - {company: 中国国家铁路集团, title: "中国铁路哈尔滨局集团2027年招聘公告（一）", url: "https://campus.niuqizp.com/schedule-78kstLCtn.html", date: "2026-11-20"}
   - {company: 中国国家铁路集团, title: "中国铁路武汉局集团2027年招聘公告（报名至12月18日，转载）", url: "https://m.gwy.com/gqzp/415932.html", date: "2026-11-19"}
   - {company: 中国国家铁路集团, title: "中国铁路北京局集团2027年招聘公告（转载）", url: "https://m.gwy.com/gqzp/415856.html", date: "2026-11-17"}
+  - {company: 中国国家铁路集团, title: "中国铁科院集团2027年校园招聘公告（共招10人，报名至2027年1月10日）", url: "https://www.gwy.com/gqzp/417968.html", date: "2026-12-30"}
   - {company: 金华银行, title: "金华银行2027届秋季校园招聘", url: "https://www.wondercv.com/xiaozhao/bank-of-jinhua-2027-autumn-campus-20515-1e9cce/", date: "2026-11-04"}
   - {company: 美图, title: "美图2027校园招聘", url: "https://www.wondercv.com/xiaozhao/meitu-2027-campus-shenzhen-xiamen-20517-ec6f01/", date: "2026-11-04"}
   - {company: 通用技术集团, title: "通用技术集团2027管培生招聘", url: "https://campus.niuqizp.com/schedule-7srYNMann.html", date: "2026-11-04"}
